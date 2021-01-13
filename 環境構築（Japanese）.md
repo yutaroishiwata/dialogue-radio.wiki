@@ -30,3 +30,12 @@ $ vercel
 ```shell
 $ npm install
 ```
+
+### 5. ブロジェクトのビルドとデプロイ
+```
+$ vercel dev
+```
+
+```
+$ vercel --prod
+```
