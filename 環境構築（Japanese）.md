@@ -1,4 +1,4 @@
-### 1. node.jsをインストール
+### 1. node.jsのインストール
 
 [node-brew](https://formulae.brew.sh/formula/node)を利用（[home-brew](https://brew.sh)を事前にインストールしている必要があります）
 ```shell
