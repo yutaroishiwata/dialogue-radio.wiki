@@ -11,7 +11,7 @@ $ nodebrew install-binary <THE-VERSION-YOU-WANT>
 or<br>
 [node.js](https://nodejs.org/en/)本体をホームページからインストール。
 
-### 2. Vercel-CLIのインストールとVercelのセットアップ
+### 2. Vercel-CLIのインストール
 [Vercel](https://vercel.com)アカウントを事前に作成しておく必要があります。
 ```shell
 $ npm i -g vercel
@@ -19,7 +19,13 @@ $ vercel --version
 $ vercel login
 ```
 
-### 3. パッケージのインストール
+### 3. Vercelのセットアップ
+プロジェクトのディレクトリで実行。
+```
+$ vercel
+```
+
+### 4. パッケージのインストール
 プロジェクトのディレクトリで実行。
 ```shell
 $ npm install
