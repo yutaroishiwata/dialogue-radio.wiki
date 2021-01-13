@@ -1,1 +1,1 @@
-Welcome to the dialogue-radio wiki!
+**開発環境構築（Japanese）**
