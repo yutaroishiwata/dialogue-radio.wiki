@@ -4,7 +4,7 @@
 ```shell
 $ brew install nodebrew
 $ nodebrew -v
-$ echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc
+$ echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc #bashを利用している場合は~/.bashrcで実行
 $ nodebrew ls-remote
 $ nodebrew install-binary <THE-VERSION-YOU-WANT>
 ```
