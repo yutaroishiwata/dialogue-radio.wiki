@@ -1,13 +1,6 @@
 ### 1. node.jsのインストール
 
-[node-brew](https://formulae.brew.sh/formula/node)を利用（[home-brew](https://brew.sh)を事前にインストールしている必要があります）
-```shell
-$ brew install nodebrew
-$ nodebrew -v
-$ echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc #bashを利用している場合は~/.bashrcで実行
-$ nodebrew ls-remote
-$ nodebrew install-binary <THE-VERSION-YOU-WANT>
-```
+[node-brew](https://formulae.brew.sh/formula/node)を利用（[home-brew](https://brew.sh)を事前にインストールしている必要があります）<br>
 or<br>
 [node.js](https://nodejs.org/en/)本体をホームページからインストール。
 
