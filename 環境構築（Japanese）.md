@@ -41,5 +41,5 @@ $ vercel --prod
 ```
 
 ### 参考リンク：
-[Vercel - Create a Next.js App and Deploy with Vercel CLI](https://www.youtube.com/watch?v=4DbNUJ-9_U4)　　
+[Vercel - Create a Next.js App and Deploy with Vercel CLI](https://www.youtube.com/watch?v=4DbNUJ-9_U4)<br>
 [GraphCMS Live | Deploying a blog to Vercel in 5 minutes](https://www.youtube.com/watch?v=UCaKt6ljno0)
