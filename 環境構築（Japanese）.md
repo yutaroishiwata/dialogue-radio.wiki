@@ -1,4 +1,4 @@
-### 1. ローカル環境にnode.jsをインストール
+### 1. node.jsをインストール
 
 [node-brew](https://formulae.brew.sh/formula/node)を利用（[home-brew](https://brew.sh)を事前にインストールしている必要があります）
 ```shell
