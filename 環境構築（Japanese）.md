@@ -10,7 +10,7 @@ or<br>
 $ npm install
 ```
 
-### 3. Vercel-CLIのインストール
+### 3. Vercel-CLIのインストールとログイン
 [Vercel](https://vercel.com)アカウントを事前に作成しておく必要があります。
 ```shell
 $ npm i -g vercel
