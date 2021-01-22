@@ -25,7 +25,7 @@ $ vercel
 ```
 
 ### 5. プロジェクトのビルドとデプロイ
-ローカルで動作確認（http://localhost:3000）
+ローカルで動作確認（[http://localhost:3000](http://localhost:3000)）
 ```
 $ vercel dev
 ```
